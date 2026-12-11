@@ -8,7 +8,7 @@
 
 ## 中文
 
-前端工程师，正在自学走向 LLM 内部——方法主要是把东西亲手做出来，搞清它为什么这样设计。
+软件工程师，什么都做一点。正在自学走向 LLM 内部——方法主要是把东西亲手做出来，搞清它为什么这样设计。
 
 **本职：** React、TypeScript、组件测试（Vitest / Testing Library / MSW）
 **业余：** CS231n → CS224n → nanoGPT，Agent 工程
@@ -34,7 +34,7 @@
 
 ## English
 
-Frontend engineer, self-studying toward LLM internals — mostly by building things to find out why they are built that way.
+Software engineer who does a bit of everything, self-studying toward LLM internals — mostly by building things to find out why they are built that way.
 
 **Day job:** React, TypeScript, component testing (Vitest / Testing Library / MSW)
 **Outside:** CS231n → CS224n → nanoGPT, agent engineering
